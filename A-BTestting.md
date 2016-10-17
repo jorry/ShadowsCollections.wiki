@@ -9,6 +9,15 @@ Tinker:
 ---
 
 ####黑马[完整的一套流程](https://drive.google.com/open?id=0B8ZZ3OYFn2moT3FNbUhmT1pxMm8)
+---
+#### 具体步骤
+* 确定a/b 的人数范围（可分为设备，地理位置等）
+* 在数据库中选定此人群
+* 下发push，通知用户的设备到server获取需要更新的代码
+* 更新程序
+* 埋点
+* 埋点上传给管理后台，供产品来分析
 
+---
 
 ![后台管理页面](https://github.com/jorry/ShadowsImage/blob/master/A:B%20Testting/A:b.jpg)
