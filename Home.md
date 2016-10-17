@@ -1,4 +1,6 @@
-[完整的一套流程](https://drive.google.com/open?id=0B8ZZ3OYFn2moT3FNbUhmT1pxMm8)###采集单个用户的信息
+黑马的[完整的一套流程](https://drive.google.com/open?id=0B8ZZ3OYFn2moT3FNbUhmT1pxMm8)
+
+###采集单个用户的信息
 
 * 通过push形式下发通知
 * app到指定的地址获取dex文件或者其他形式的文件
