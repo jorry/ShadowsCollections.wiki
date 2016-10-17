@@ -2,8 +2,7 @@
 
 
 Tinker:                      
-
-    https://github.com/Tencent/tinker
+  https://github.com/Tencent/tinker
 
 开发人员请认真阅读：
              
