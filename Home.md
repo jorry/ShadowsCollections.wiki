@@ -13,6 +13,7 @@ Tinker:
 ---
 ###采集单个用户的信息
 [具体流程](https://drive.google.com/open?id=0B8ZZ3OYFn2moeHc0ZGZ3ZmdJUHc)
+https://drive.google.com/open?id=0B8ZZ3OYFn2moNHA4NkdqNFM3bEU
 * 通过push形式下发通知
 * app到指定的地址获取dex文件或者其他形式的文件
 * app更新代码（前后台切换或者锁屏/开屏可以更新apk代码）
