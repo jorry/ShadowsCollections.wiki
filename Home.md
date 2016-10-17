@@ -8,10 +8,10 @@ Tinker:
 
 ---
 
-###黑马[完整的一套流程](https://drive.google.com/open?id=0B8ZZ3OYFn2moT3FNbUhmT1pxMm8)
+####黑马[完整的一套流程](https://drive.google.com/open?id=0B8ZZ3OYFn2moT3FNbUhmT1pxMm8)
 
 ---
-###采集单个用户的信息
+####采集单个用户的信息
 [具体流程 1.](https://drive.google.com/open?id=0B8ZZ3OYFn2moeHc0ZGZ3ZmdJUHc)
 
 [具体流程2](https://drive.google.com/open?id=0B8ZZ3OYFn2moNHA4NkdqNFM3bEU)
@@ -22,6 +22,8 @@ Tinker:
 * 页面销毁后，上传用户行为到Server并解析存储到数据库
 * 后台管理页面来读取数据库把用户行为展示出来
 * 排查用户的行为后更新通过热修复来修复此问题或者等待下次发版
+
+---
 
 人员分配：
      2人完成Tinker 的demo 运行
@@ -34,8 +36,8 @@ Tinker:
 高：     等我文档完成后，开始完成相关工作
 
 10月24日，开始调试。开始做下个功能的实现
-
-###需要统计哪些数据(用户的行为,从进入页面开始，每一步都需要统计,直到退出页面)
+---
+####需要统计哪些数据(用户的行为,从进入页面开始，每一步都需要统计,直到退出页面)
 * 用户网络请求/服务器返回的数据
 * 设备类型
 * 当前网络请求
