@@ -1,6 +1,3 @@
-黑马[完整的一套流程](https://drive.google.com/open?id=0B8ZZ3OYFn2moT3FNbUhmT1pxMm8)
-
-
 Tinker:                      
   https://github.com/Tencent/tinker
 
@@ -9,7 +6,9 @@ Tinker:
 
   https://github.com/Tencent/tinker/issue
 
-----
+---
+黑马[完整的一套流程](https://drive.google.com/open?id=0B8ZZ3OYFn2moT3FNbUhmT1pxMm8)
+---
 ###采集单个用户的信息
 [具体流程](https://drive.google.com/open?id=0B8ZZ3OYFn2moeHc0ZGZ3ZmdJUHc)
 * 通过push形式下发通知
