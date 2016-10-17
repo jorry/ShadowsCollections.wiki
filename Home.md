@@ -1,5 +1,10 @@
 黑马[完整的一套流程](https://drive.google.com/open?id=0B8ZZ3OYFn2moT3FNbUhmT1pxMm8)
 
+Tinker   :                      https://github.com/Tencent/tinker
+开发人员请认真阅读：https://github.com/Tencent/tinker/wiki
+                                    https://github.com/Tencent/tinker/issue
+
+
 ###采集单个用户的信息
 [具体流程](https://drive.google.com/open?id=0B8ZZ3OYFn2moeHc0ZGZ3ZmdJUHc)
 * 通过push形式下发通知
@@ -24,3 +29,6 @@
 10月24日，开始调试。开始做下个功能的实现
 
 ###TODO
+* 需要推送账号，用于通知app获取补丁代码
+* 需要服务器：1. 获取补丁安装包。2. 上传被统计的卖点代码
+* 需要确定服务器用node写还说java
