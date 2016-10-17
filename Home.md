@@ -1,8 +1,14 @@
 黑马[完整的一套流程](https://drive.google.com/open?id=0B8ZZ3OYFn2moT3FNbUhmT1pxMm8)
 
-Tinker   :                      https://github.com/Tencent/tinker
-开发人员请认真阅读：https://github.com/Tencent/tinker/wiki
-                                    https://github.com/Tencent/tinker/issue
+
+Tinker   :                      
+
+      https://github.com/Tencent/tinker
+
+开发人员请认真阅读：
+             
+      https://github.com/Tencent/tinker/wiki
+      https://github.com/Tencent/tinker/issue
 
 
 ###采集单个用户的信息
