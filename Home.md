@@ -1,7 +1,7 @@
 黑马[完整的一套流程](https://drive.google.com/open?id=0B8ZZ3OYFn2moT3FNbUhmT1pxMm8)
 
 ###采集单个用户的信息
-
+[具体流程](https://drive.google.com/open?id=0B8ZZ3OYFn2moeHc0ZGZ3ZmdJUHc)
 * 通过push形式下发通知
 * app到指定的地址获取dex文件或者其他形式的文件
 * app更新代码（前后台切换或者锁屏/开屏可以更新apk代码）
@@ -22,3 +22,5 @@
 高：     等我文档完成后，开始完成相关工作
 
 10月24日，开始调试。开始做下个功能的实现
+
+###TODO
