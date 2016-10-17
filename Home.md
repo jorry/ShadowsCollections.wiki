@@ -4,10 +4,9 @@
 Tinker:                      
   https://github.com/Tencent/tinker
 
-开发人员请认真阅读：
-             
-    https://github.com/Tencent/tinker/wiki
-    https://github.com/Tencent/tinker/issue
+开发人员请认真阅读：    
+  https://github.com/Tencent/tinker/wiki
+  https://github.com/Tencent/tinker/issue
 
 
 ###采集单个用户的信息
