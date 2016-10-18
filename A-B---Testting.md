@@ -28,3 +28,7 @@ Tinker:
 ---
 ###后台管理
 ![后台管理页面](https://github.com/jorry/ShadowsImage/blob/master/A:B%20Testting/A:b.jpg)
+
+---
+###后台管理 a / b testting 的数据呈现
+![数据呈现](https://github.com/jorry/ShadowsImage/blob/master/A:B%20Testting/A:B%20testting%20%E5%90%8E%E5%8F%B0%E5%91%88%E7%8E%B0.jpg)
