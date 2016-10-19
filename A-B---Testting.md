@@ -11,6 +11,15 @@ Tinker:
 ####黑马[完整的一套流程](https://drive.google.com/open?id=0B8ZZ3OYFn2moT3FNbUhmT1pxMm8)
 
 ---
+#### 接口
+
+sosoApi 
+
+* push
+
+* 提交：请查看“A/B testting 数据提交”
+
+---
 
 #### 具体步骤
 * 确定a/b 的人数范围（可分为设备，版本）
