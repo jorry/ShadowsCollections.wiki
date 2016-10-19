@@ -12,9 +12,21 @@ Tinker:
 ![完整流程](https://github.com/jorry/ShadowsImage/blob/master/H5/%E6%9B%B4%E6%94%B9H5%E4%BA%A4%E4%BA%92.png)
 
 ---
+
+### 后台管理页面
+![后台](https://github.com/jorry/ShadowsImage/blob/master/%E4%BF%AE%E6%94%B9%E5%BC%95%E6%93%8E/%E4%BF%AE%E6%94%B9%E5%BC%95%E6%93%8E.jpg)
+
+---
+
 ### 接口协议
 
 请看SosoApi接口
 
 * 
-* ps: 需要增量更新补丁(如果用户补丁失败，每次打开app都将进行反复进行补丁操作) 
+---步骤
+
+* App 需要完成的是增量更新引擎代码
+
+   更新的比例: 25%,50%,75%,100%
+
+* 当完成100% 后，会把修复失败的用户重新修复一次
